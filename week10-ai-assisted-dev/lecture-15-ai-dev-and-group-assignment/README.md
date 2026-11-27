@@ -7,6 +7,10 @@
 - [03 - Book Shelf demo /grill-me, /to-spec, /to-tickets](https://medieinstitutet.sharepoint.com/sites/FED25D/_layouts/15/stream.aspx?id=%2Fsites%2FFED25D%2FDelade%20dokument%2F09%20JavaScript%20Ramverk%2FRecordings%2FJavaScript%20Ramverk%2D20261126%5F110357%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee228a453%2D4c14%2D45fc%2D9c3a%2Ddfd2fd5ceb57)(55m)
 - [04 - Presentera gruppuppgift och Etapp 1](https://medieinstitutet.sharepoint.com/sites/FED25D/_layouts/15/stream.aspx?id=%2Fsites%2FFED25D%2FDelade%20dokument%2F09%20JavaScript%20Ramverk%2FRecordings%2FJavaScript%20Ramverk%2D20261126%5F115856%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E22c3863b%2Dd15e%2D4b8e%2Dad21%2D0f992bd60fe6)(6m)
 
+<br />
+<br />
+
+- [05 - Book shelf demo part 2 (friday - coming soon)]()()
 
 ## Goals
 
