@@ -2,7 +2,7 @@
 
 
 ## Video links
-- [01 - Stripe slides and code walkthrough....coming soon]()()
+- [01 - Stripe slides and code walkthrough](https://medieinstitutet.sharepoint.com/sites/FED25D/_layouts/15/stream.aspx?id=%2Fsites%2FFED25D%2FDelade%20dokument%2F09%20JavaScript%20Ramverk%2FRecordings%2FJavaScript%20Ramverk%2D20261203%5F090629%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Edc832e74%2D86cb%2D4413%2Da8bc%2Dbd5409e5f948)(55m)
 
 
 ## Goals

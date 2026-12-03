@@ -1,7 +1,7 @@
 # Integration 1: search with Algolia (Products)
 
 ## Video links
-- [02 - Algolia slides and code walkthrough....coming soon]()()
+- [02 - Algolia slides and code walkthrough](https://medieinstitutet.sharepoint.com/sites/FED25D/_layouts/15/stream.aspx?id=%2Fsites%2FFED25D%2FDelade%20dokument%2F09%20JavaScript%20Ramverk%2FRecordings%2FJavaScript%20Ramverk%2D20261203%5F102155%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5d9624f3%2Dae3b%2D4048%2D8a64%2D0eb233bdb809)(29m)
 
 
 ## Goals
